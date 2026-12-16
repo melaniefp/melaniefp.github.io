@@ -1,0 +1,16 @@
+- **2026-10** — Excited to join the [Superintelligence Team](https://www.geekwire.com/2025/microsoft-forms-new-superintelligence-team-to-pursue-humanist-ai-under-mustafa-suleyman/) at Microsoft AI in London!
+- **2026-09** — Our paper [Harm is not Universal: Community-Specific Toxicity Detection for Disability Communities in Text-to-Image Models](https://arxiv.org/abs/2607.24898) has been accepted to AAAI 2027.
+- **2026-07** — [Beyond Explainable AI (XAI): An Overdue Paradigm Shift and Post-XAI Research Directions](https://arxiv.org/abs/2602.24176) is under second-round revisions at Nature.
+- **2025-04** — We presented [Beyond Flatland: A Geometric Take on Matching Methods for Treatment Effect Estimation](https://arxiv.org/abs/2409.05459) at CLeaR (Causal Learning and Reasoning) 2025.
+- **2024** — I served as Area Chair for AISTATS 2024.
+- **2023-12** — We presented our work [AIRIVA: A Deep Generative Model of Adaptive Immune Repertoires](https://proceedings.mlr.press/v219/pradier23a.html) at Machine Learning for Healthcare (MLHC) 2023.
+- **2023-04** — I gave an invited talk, "Decoding the Immune System to Diagnose Disease at Microsoft Research", at the [From Science to Society](https://bfrdelpino.com/clubes-tematicos/club-de-cientificos/from-science-to-society/) workshop at the University of Cambridge.
+- **2023** — I co-organised the NeurIPS workshop "Deep Generative Models for Health" (DGM4H).
+- **2022-12** — Check out our work [Repairing Neural Networks by Leaving the Right Past Behind](https://proceedings.neurips.cc/paper_files/paper/2022/hash/552260cfb5e292e511eaa780806ac984-Abstract-Conference.html) at NeurIPS 2022!
+- **2022** — I co-organised the NeurIPS 2022 Competition on Bayesian Deep Learning, and the ICBINB workshop series continued at NeurIPS 2022.
+- **2022-08** — Check out our paper [Do Clinicians Follow Heuristics in Prescribing Antidepressants?](https://www.sciencedirect.com/science/article/pii/S0165032722004724) in the Journal of Affective Disorders.
+- **2022-07** — Our NeurIPS 2021 competition report [Evaluating Approximate Inference in Bayesian Deep Learning](https://proceedings.mlr.press/v176/wilson22a.html) is out.
+- **2021-05** — We presented our HCI work [Designing AI for trust and collaboration in Time-Constrained Medical Decisions](https://dl.acm.org/doi/abs/10.1145/3411764.3445385) at ACM CHI 2021, and [Preferential MoE](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378634/) at AMIA 2021.
+- **2021-01** — [Predicting Change in Diagnosis from Major Depression to Bipolar Disorder after Antidepressant Initiation](https://www.nature.com/articles/s41386-020-00838-x) was published in Neuropsychopharmacology.
+- **2020-12** — I co-organised the NeurIPS workshop "I Can't Believe It's Not Better" — [ICBINB@NeurIPS 2020](https://i-cant-believe-its-not-better.github.io/).
+- **2020-11** — Very excited to join [Microsoft Research](https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/) as a Senior Researcher in Cambridge, UK!
